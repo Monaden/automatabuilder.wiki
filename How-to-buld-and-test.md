@@ -33,3 +33,17 @@ repository for sharing with other developers and projects.
 for more details click [here!](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
 
 For the stage the automatabuilder is a.t.m we only need to use `mvn test` which will execute 1, 2 and 3 . 
+and you'll hopefully get something like 
+
+```
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 2.253s
+```
+
+after you see this you're _approved_ to push your branch and do a pull request ;)
