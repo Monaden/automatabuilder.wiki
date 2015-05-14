@@ -1,5 +1,3 @@
-#How to build and test
-
 ## Build
 ### Prerequisite
 
