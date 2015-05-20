@@ -1,0 +1,1 @@
+Om du har några problem eller undrar något angående Git eller GitHub så kan du hoppa in på Monadens HipChat, där finns det folk som kan hjälpa dig.
